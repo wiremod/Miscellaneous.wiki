@@ -1,20 +1,19 @@
 ### About this guide
-When you follow *Part 1: Troubleshooting GMod*, we can almost guarantee that your wiremod works as intended. Go through the steps with care and your problems will be fixed as fast as possible.
-If the guide doesn't fix your problems, it's essential that you provide all the information asked for in Part 2: How to help us help you. With the information we can verify that you are not a pirate and give us the tools to help you.
+When you follow **Part 1: Troubleshooting GMod**, we can almost guarantee that your Wiremod works as intended. *Go through the steps with care and your problems will be fixed as fast as possible.*
 
-### Part 1: Troubleshooting Gmod
+If the guide doesn't fix your problems, it's essential that you provide all the information asked for in **Part 2: How to help us help you.** With the information, we can verify that you are not a pirate and give us the tools to help you.
 
-**IMPORTANT:** Test in **Single Player,** as a servers copy of wiremod will override yours (meaning if the servers copy is messed up, yours will appear bugged too)
+### Part 1: Troubleshooting GMod
 
-- **Are you a pirate?** If you are, don't ask for help, don't pass go, don't collect 200. Once you are found to be a pirate, you will be permabanned on the spot, so just don't bother.
+**IMPORTANT:** Test in **single player**, as a server's copy of Wiremod will override yours (meaning if the server's copy is messed up, yours will appear bugged too).
+
+- **Are you a pirate?** If you are, don't ask for help, don't pass go, don't collect 200. Once you are found to be a pirate, we will refuse to help you, and, if possible, you will be permabanned on the spot, so just don't bother.
 - Are you looking at the WIRE tab in the upper right?
-- Make sure your wiremod is fully updated.
+- Make sure your Wiremod is fully updated.
 - Delete the garrysmod/cache folder. The whole thing. See if the problem still occurs.
-- Try verifying your gmod. Do this by right-clicking Garry's Mod in steam, click properties, go to "Local Files" tab, then click "verify integrity of game cache." Now see if you have the problem.
+- Try verifying your GMod. Do this by right-clicking Garry's Mod in Steam, click Properties, go to "Local Files" tab, then click "verify integrity of game cache." Now see if you have the problem.
 
-**We only support one configuration:** GMod sandbox, with only wiremod installed.
-
-Wiremod often works fine with with most mods, but for troubleshooting and support purposes, we want to narrow things down as much as we can.
+**We only support one configuration:** GMod sandbox, with only Wiremod installed. Wiremod often works fine with with most mods, but for troubleshooting and support purposes, we want to narrow things down as much as we can.
 
 If you figure out that it's a mod conflict, feel free to let us know, but we need exact reproducibility steps. If it's wire, we'll fix it. But, if the other mod is causing problems, such as with unclean code, there's nothing we can do about that.
 
@@ -58,13 +57,12 @@ If you have any maps you downloaded which included anything more than just a .bs
 
 **"Attempted to index local 'GPU'" Error Fix**
 
-Do this: http://wiremod.com/forum/showthread.php?t=18690&p=180797&viewfull=1#post180797
+Do this: http://wiremod.com/forum/showthread.php?t=18690&p=180797&viewfull=1#post180797 (dead)
 
 **Hologram Checksum Error fix**
 
 If holograms aren't working, or you are getting an error like this:
 
-
 > "Error Vertex File for 'Holograms\cube.mdl' checksum <number>, should be <number>"
 
-Then delete the "garrysmod/garrysmod/models/Holograms" folder.
+Try deleting the `garrysmod/garrysmod/models/Holograms` folder.
