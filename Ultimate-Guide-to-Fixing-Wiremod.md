@@ -49,16 +49,6 @@ Wiremod isn't compatible with saved games. Use advanced duplicator instead.
 
 This is an issue with Garry's Mod. We can't do anything about it. Don't post here, bother Garry to fix addon loading on Mac.
 
-**Easter Egg Fix**
-
-If you are getting the notification saying a portion of a script ran that shouldn't have, then your problem is a ID:10T error. Delete all folders in garrysmod EXCEPT addons, data, and maps.
-
-If you have any maps you downloaded which included anything more than just a .bsp, you need to get them again.
-
-**"Attempted to index local 'GPU'" Error Fix**
-
-Do this: http://wiremod.com/forum/showthread.php?t=18690&p=180797&viewfull=1#post180797 (dead)
-
 **Hologram Checksum Error fix**
 
 If holograms aren't working, or you are getting an error like this:
