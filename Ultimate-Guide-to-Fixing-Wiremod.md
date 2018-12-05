@@ -43,7 +43,7 @@ Then, type "condump" in your console, and upload latest condump file. It is situ
 
 **Wire errors when loading a saved game**
 
-Wiremod isn't compatible with saved games. Use advanced duplicator instead.
+Wiremod isn't compatible with saved games. Use the advanced duplicator tool instead.
 
 **Wiremod Doesn't Load on Mac**
 
