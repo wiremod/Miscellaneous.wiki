@@ -8,7 +8,7 @@ If the guide doesn't fix your problems, it's essential that you provide all the 
 **IMPORTANT:** Test in **single player**, as a server's copy of Wiremod will override yours (meaning if the server's copy is messed up, yours will appear bugged too).
 
 - **Are you a pirate?** If you are, don't ask for help, don't pass go, don't collect 200. Once you are found to be a pirate, we will refuse to help you, and, if possible, you will be permabanned on the spot, so just don't bother.
-- Are you looking at the WIRE tab in the upper right?
+- Are you looking at the WIRE tab in the upper right of the Q menu?
 - Make sure your Wiremod is fully updated.
 - Delete the garrysmod/cache folder. The whole thing. See if the problem still occurs.
 - Try verifying your GMod. Do this by right-clicking Garry's Mod in Steam, click Properties, go to "Local Files" tab, then click "verify integrity of game cache." Now see if you have the problem.
