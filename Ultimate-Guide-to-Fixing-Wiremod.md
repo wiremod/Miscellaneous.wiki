@@ -13,7 +13,7 @@ If the guide doesn't fix your problems, it's essential that you provide all the 
 - Delete the garrysmod/cache folder. The whole thing. See if the problem still occurs.
 - Try verifying your GMod. Do this by right-clicking Garry's Mod in Steam, click Properties, go to "Local Files" tab, then click "verify integrity of game cache." Now see if you have the problem.
 
-**We only support one configuration:** GMod sandbox, with only Wiremod installed. Wiremod often works fine with with most mods, but for troubleshooting and support purposes, we want to narrow things down as much as we can.
+**We only support one configuration:** GMod sandbox, with only Wiremod installed. Wiremod often works fine with with most mods, but for troubleshooting and support purposes, we don't want to end up wasting time trying to solve a problem with Wiremod if it was actually an addon conflict.
 
 If you figure out that it's a mod conflict, feel free to let us know, but we need exact reproducibility steps. If it's wire, we'll fix it. But, if the other mod is causing problems, such as with unclean code, there's nothing we can do about that.
 
